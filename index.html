@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon" href="./image/pexels-nxbid0-18234151.jpg" type="image/x-icon">
+</head>
+<style>
+    /* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 15px 20px;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: red;
+}
+ul
+{
+    list-style: none;
+    display: flex;
+}
+
+li 
+{
+    color: black;
+}
+
+li a{
+    text-decoration: none;
+    color: black;
+    margin: 1vh;
+
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  gap: 4vw;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+}
+
+/* Dropdown Menu */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #eee;
+  display: none;
+  flex-direction: column;
+  list-style: none;
+  padding: 10px 0;
+  min-width: 200px;
+  z-index: 999;
+}
+
+.dropdown-content a {
+  padding: 10px 20px;
+  color: #333;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Contact Button */
+.btn {
+  padding: 20px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+.btn:hover{
+    background-color: white;
+    color: black;
+    text-align: center;
+}
+.hero
+{
+    height: 78vh;
+    background-image: url(./image/hero\ \(2\).jpg);
+    background-size: cover;
+    width: 100%; 
+    background-position: center;
+    position: relative;
+    color: white;
+    background-repeat: no-repeat;
+    margin-bottom: 50px;
+}
+.left-content
+{
+    width: 500px;
+    color:white;
+    font-size: 2rem;
+    padding: 30px;
+}
+.left-content p
+{
+    font-size: 20px;
+    color: white;
+}
+.left-content h1{
+    color: white;
+    width: 50vw;
+}
+.hero-btn
+{
+    width: 8rem;
+    height: 3rem;
+    border-radius: 2vh;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+.hero-btn-1
+{
+    width: 8rem;
+    height: 3rem;
+    border-radius: 2vh;
+    background-color: white;
+    color: gray;
+    border: none;
+}
+.exp
+{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.exp p{
+    color: gray;
+}
+.exp h1{
+font-size: 3rem;
+}
+.main{
+    justify-content: center;
+    width: 96vw; 
+    height: 95vh;
+    gap: 50px;
+    padding: 1rem;
+    display: flex;
+    border-radius: 1rem;
+}
+.car-category
+{
+  width: 23vw; 
+  margin-bottom: 10rem;
+  box-shadow: 16px #333;
+  box-shadow: 10px 10px 10px 10px #333;
+  border: 1px solid #333;
+  border-radius: 2px;
+  
+} 
+
+.car-category img{
+    width: 23vw;
+    height: 10rem;
+    border-radius: 2px;
+}
+
+.view-btn
+{
+    width: 80%;
+    height: 6vh;
+    background-color: white;
+    border: 1px solid gray;
+    text-align: center;
+    border-radius: 5px;
+    padding: 0rem;
+    margin-left: 20px;
+    margin-top: 10px;
+
+}
+.vehicles-section
+{
+    height: 100vh;
+    width: 97vw;
+    background-color: whitesmoke;
+    margin-top: 2rem;
+    padding-top: 50px;
+
+}
+/* Featured Vehicles */
+.feature {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.left{
+    width: 60vw;
+}
+.right{
+    width: 40vw;
+}
+.right button
+{
+    height: 50px;
+    width: 180px;
+    border-radius: 10px;
+    margin-left: 250px;
+    background-color: black;
+    color: white;
+    
+}
+.right button:hover{
+    background-color: white;
+    color: black;
+}
+ .main-card
+{
+    height: 70vh;
+    width: 93vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem ;
+    padding: 1rem;
+    background-color: whitesmoke;
+
+}
+.card-1{
+    width: 80vw;
+    height: 60vh;
+    justify-content: center;
+    background-color:white;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    box-shadow: 10px 10px 10px #333;
+    border: 1px solid #333;
+
+}
+.card-1 img
+{
+    width: 258px;
+    height: 170px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.card-1 ul{ 
+    display: block;
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+.card-1 h1{
+    font-size: x-large;
+    text-align: center;
+}
+.veh-btn
+{
+    height: 2.5rem;
+    width: 30vh;
+    border-radius: 5px;
+    text-align: center;
+    margin-left: 8vh;
+
+}
+ .card-1 li.check::before {
+  content: "✔️ ";
+} 
+
+  .choose{
+    text-align: center;
+    margin-top: 10vw;
+    margin-right: 0px;
+}
+.choose p{
+    color: grey;
+}  
+ .click{
+    height: 50vh;
+    width: 89vw;
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    justify-content: center;
+
+} 
+ .text{
+    width: 15rem;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    box-shadow: 2rem;
+    justify-content: center;
+    background-color: whitesmoke;
+    text-align: center;
+    box-shadow: 10px 10px 10px 10px #333;
+    border: 1px solid #333;
+}
+text h1{
+  
+    display: flex;
+}
+.text p{
+    text-align: center;
+    font-size: large;
+    color: gray;    
+}  
+ .customers{
+    text-align: center;
+    background-color: #333;
+    margin-top: 1rem;
+    color: whitesmoke;
+    padding: 1rem;
+    font-size: large;
+    width: 97vw;
+}
+.customers h1{
+    margin-bottom: 20px;
+}
+  .customer-card{
+    height: 55vh;
+    width: 90vw;
+    display: flex;
+    gap: 30px;
+    padding: 1rem;
+    justify-content: center;
+} 
+.cardss{
+    border: 1px solid dimgrey;
+    background-color: dimgrey;
+    text-align: center;
+    border-radius : 1rem;
+    box-shadow: 10px 10px 10px 10px black;
+    transition: transform 0.3s ease; 
+}
+ .cardss h1{
+    font-size: x-large;
+    margin-top: 1rem;
+}
+.cardss h4{
+    font-size: small;
+    margin-bottom: 10px;
+}
+.cardss h3{
+    margin-right: 1rem;
+    margin-bottom: 10px;
+}
+.cardss p{
+    text-align: center;
+    margin-bottom: 10px;
+}
+ .car{
+    background-image: url(./image/car4.jpg);
+    background-color: dimgray;
+    background-size: cover;
+    background-position: center;
+    padding: 1rem;
+    background-color: white;
+    text-align: center;
+    width: 97vw;
+}
+ .car h2{
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: white;
+}
+.car p{
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: white;
+}
+.browse{
+
+    color: dimgray ;
+    border: none;
+    padding: 1rem 1rem;
+    margin-right: 1vh;
+    font-size: 3vh;
+    border-radius: 1rem;
+}
+button:hover{
+    background-color: black;
+    color: white;
+   
+}
+.card {
+  border: none;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+/* Mobile View */
+@media (max-width: 768px) {
+.navbar{
+    flex-direction: column;
+    gap: 2rem;
+}
+.nav-links{
+    flex-direction: column;
+    gap: 1rem;
+}
+.left-content h1{
+    color: white;
+    width: 90vw;
+}
+.hero{
+    padding: 1rem 5%;
+    text-align: center;
+}
+.main{
+    flex-direction: column;
+    margin-top: 90vw ;
+    text-align: center;
+    margin-left: 20vw;
+    flex-wrap: wrap;
+}
+.car-category:hover, .card-1:hover, .cardss:hover, .text:hover {
+   transform: translateY(-20px); 
+}
+.car-category img{
+  width: 60vw;
+  text-align: center;
+  height: 30vh;
+}
+.car-category{
+   width: 60vw;
+   text-align: center;
+   height: 70vh;
+   transition: transform 0.3s ease; 
+}
+.feature{
+    margin-top: 80vw;
+    flex-direction: column;
+}
+.left{
+    flex-direction: column;
+    text-align: center;
+}
+.right{
+    flex-direction: column;
+    text-align: center;
+}
+.main-card{
+    flex-direction: column;
+    margin-top: 120vw ;
+    background-color: white;
+}
+.card-1 img{
+  width: 60vw;
+}
+.card-1{
+    background-color: white;
+    margin-left: 20vw;
+    width: 60vw;
+    height: 100vh;
+    transition: transform 0.3s ease; 
+}
+.choose{
+    margin-top: 130vw;
+}
+.vehicles-section{
+    background-color: white;
+}
+.card-1 button{
+    width: 40vw;
+}
+.click{
+    flex-direction: column;
+    margin-top: 50vw;
+}
+.text{
+    text-align: center;
+    justify-content: center;
+    width: 60vw;
+    margin-left: 20vw;
+    transition: transform 0.3s ease; 
+}
+.customers{
+    margin-top:50vw;
+}
+.customer-card{
+    flex-direction: column;
+    margin-top: 50vw;
+}
+.car{
+    margin-top: 0vw;
+}
+.customers{
+    height: 170vw;
+}
+}
+   
+</style>
+<body>
+       <header>
+         <nav class="navbar">
+            <div class="logo">Drive<span>Smart</span></div>
+            <ul class="nav-links">
+                 <li><a href="./home.html">Home</a></li>
+                 <li class="dropdown">
+                    <a href="./vehical.html">Vehical</a>
+                <ul class="dropdown-content">
+                    <li><a href="#">Nissa Patrol</a></li>
+                    <li><a href="#">Ford Mustang</a></li>
+                    <li><a href="#">General Motos</a></li>
+                    <li><a href="#">Maruti Suzuki</a></li>
+                    <li><a href="#">Great Wall Motors</a></li>
+                </ul>
+            </li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./contact2.html">Contact Us</a></li>
+        </ul>
+            <button class="btn">Contact Sales</button>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="left-content">
+            <h1>Find Your Perfect Drive</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At beatae doloremque nisi expedita minus ea.</p>
+            <button class="hero-btn">Browse Inventory</button>
+            <button class="hero-btn-1">Contact Us</button>
+        </div>
+    </section>
+    <div class="exp">
+    <h1>Explore Our Collection</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed quae exercitationem eum alias impedit delectus!</p>
+    </div>
+
+    <!-- card section start -->
+    <div class="main">
+        <!-- card 1 -->
+    <div class="car-category">
+        <img src="./image/hero (2).jpg" alt="" width="200px">
+        <h1>SUVS</h1>
+        <p>
+           Lorem, ipsum dolor sit amet consectetur adipisicing elit. Praesentium inventore asperiores enim deleniti laudantium assumenda.
+        </p>
+        <button class="view-btn">view all</button>
+    </div>
+     <div class="car-category">
+        <img src="./image/BMW-4.jpg" alt="" width="200px">
+        <H1>Sedana</H1>
+        <p>
+             Lorem, ipsum dolor sit amet consectetur adipisicing elit. Praesentium inventore asperiores enim deleniti laudantium assumenda.
+        </p>
+        <button class="view-btn">view all</button>
+    </div>
+     <div class="car-category">
+        <img src="./image/sports.jpg" alt="" width="200px">
+        <h1>Sports Car</h1>
+        <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Praesentium inventore asperiores enim deleniti laudantium assumenda.
+        </p>
+        <button class="view-btn">view all</button>
+    </div>
+</div>
+<section class="vehicles-section">
+<div class="feature">
+    <div class="left">
+        <h1>Featured Vehicles</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+    </div>
+    <div class="right">
+        <button>View All Inventory</button>
+    </div>
+</div>
+<!-- vehicles card  start-->
+
+<div class="main-card">
+    <div class="card-1">
+        <img src="./image/car1.jpg" alt="">
+        <h1>Mercedes-Benz GLE</h1>
+        <ul>
+            <li class="check">Leather Seats</li>
+            <li class="check">Navigation System</li>
+            <li class="check">Panaromic Roof</li>
+        </ul>
+        <button class="veh-btn">View Details</button>
+    </div>
+
+        <div class="card-1">
+        <img src="./image/car2.jpg" alt="">
+        <h1>BMW 5 series</h1>
+        <ul>
+            <li class="check">Heated Seats</li>
+            <li class="check">Premium Sound System</li>
+            <li class="check">Drive Assistance</li>
+        </ul>
+        <button class="veh-btn">View Details</button>
+    </div>
+
+        <div class="card-1">
+        <img src="./image/car3.jpg" alt="">
+        <h1>porshe 911</h1>
+        <ul>
+            <li class="check">Sport Chrono package</li>
+            <li class="check">Carbon Ceramic Brakes</li>
+            <li class="check">Adaptive Sport Seats</li>
+        </ul>
+        <button class="veh-btn">View Details</button>
+    </div>
+
+
+        <div class="card-1">
+        <img src="./image/car4.jpg" alt="">
+        <h1>Audi Q7</h1>
+        <ul>
+            <li class="check">Virtual Cockpit</li>
+            <li class="check">Bang & Olufsen Sound</li>
+            <li class="check">Air Suspention</li>
+        </ul>
+        <button class="veh-btn">View Details</button>
+    </div>
+</div>
+    <div class="choose">
+    <h2>WHY CHOOSE US</h2>
+        <p>
+            At DriveSmart, We're committed to providing an exceptional car buying experience with unmatched service and value.
+        </p>
+    </div>
+    <!-- card section  -->
+     <div class="click">
+        <!-- card -->
+         <div class="text">
+            <div style="margin-top: 10px;">
+  <span style="color: black; font-size: 1.5em;">✔️ </span>
+   </div>
+            <h2>Quality Vehicales</h2>
+            <p>every vehical in our inventory undergoes a rigorous inspection proces to ensure top-notch quality and safety</p>
+         </div>
+
+         <div class="text">
+            <div style="margin-top: 10px;">
+  <span style="color: black; font-size: 1.5em;">🕒</span>
+   </div>
+            <h2>Quick and Easy process</h2>
+            <p>Our streamlined purchasing process makes buying a car simple, saving you valuble time and effort.</p>`
+        </div>
+
+         <div class="text">
+               <div style="margin-top: 10px;">
+  <span style="color: black; font-size: 1.5em;">👍🏿</span>
+   </div>
+            <h2>Customer satisfaction</h2>
+            <p>Our dedicated team provide personalized service to ensure your complete satisfaction from brosing to purchas.</p>
+        </div>
+
+         <div class="text">
+             <div style="margin-top: 10px;">
+  <span style="color: black; font-size: 1.5em;">🔰</span>
+   </div>
+            <h2>Extended warranties</h2>
+            <p>protect your invesment with comprehensive warranty option that provide peace of mind from years to com.</p>
+        </div>
+     </div>
+     <section class="customers">
+     <div class="Customer">
+        <h1>
+            What Our Customers Says
+        </h1>
+        <p>
+            Don't just take our word for it. Hear what our satisfied customers have to says about their experience with DriveSmart
+        </p>
+    </div>
+    <!-- section card -->
+     <div class="customer-card">
+        <!-- cards -->
+         <div class="cardss">
+            <h1>Sarah johnson</h1>
+            <h4>business owner</h4>
+            <p>Drivesmart provided an exceptional buying experience. Thear knowledge staff help me find the perfect SUV MY family , and their fiancing option were flexble and completive</p>
+            <div style="margin-top: 10px;">
+  <span style="color: gold; font-size: 1.5em;">★ ★ ★ ★ ★</span>
+   </div>
+        </div>
+        <div class="cardss">
+            <h1>Michael chen</h1>
+            <h4>software engineer</h4>
+            <p>i was looking for a specific model and Drivesmart went above and beyond to locate it for me. The entire process was smoth, transparent and i couldn't be happies</p>
+            <div style="margin-top: 10px;">
+  <span style="color: gold; font-size: 1.5em;">★ ★ ★ ★ ★</span>
+   </div>
+        </div>
+        <div class="cardss">
+            <h1>EmilyRodrigues</h1>
+            <h4>Marketing director</h4>
+            <p>After visiting several dealership, Drivesmart droof out for their no-pressure aproach and exceptional inventory. Their staff was knowledgeble and made buying my new car</p>
+            <div style="margin-top: 10px;">
+  <span style="color: gold; font-size: 1.5em;">★ ★ ★ ★ ★</span>
+   </div>
+        </div>
+     </div>
+</section>
+<section class="car">
+    <h2>Ready to find your Dream car</h2>
+    <p>browse our extensive inventory , schedule a test drive , or contact us today. We are here to help you find the perfect vehical that fits your lifestyle.</p>
+    <button class="browse">Browse Inventory</button>
+    <button class="browse">contact us</button>
+
+  </section>
+ </body>
+</html>

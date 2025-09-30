@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vehical page</title>
+    <link rel="shortcut icon" href="./image/pexels-nxbid0-18234151.jpg" type="image/x-icon">
+</head>
+<style>
+     body{
+    margin: 0%;
+    padding: 0%;
+    background-color: white;
+}
+.navbar{
+    display: flex;
+    background-color: white;
+    height: 50PX;
+    width: 195vh;
+    padding: 1rem;
+    justify-content: space-between;
+    font-size: large;
+    overflow: hidden;
+}
+ .logo{
+    color: black;
+    font-size: 1.9rem;
+    justify-content: center;
+
+}
+span{
+    color: red;
+
+}
+ul
+{
+    list-style: none;
+    display: flex;
+    gap: 4VW;
+}
+
+li 
+{
+    color: black;
+}
+
+li a{
+    text-decoration: none;
+    color: black;
+    margin: 1vh;
+
+}
+.btn{
+    height: 9vh;
+    width: 10vw;
+    background-color: black;
+    color: white;
+    border-radius: 1vh;
+    text-align: center;
+} 
+ .btn:hover{
+    background-color: white;
+    color: black;
+ }
+     .hero-2{
+    height: 80vh;
+    background-image: url(./image/car11\ \(1\).jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    box-shadow: 1vh;
+    position: relative;
+}
+.hero-2::before{
+    content: '';
+    background-color: rgba(0, 0, 0, 0.395);
+    height: 80vh;
+    z-index: 10;
+    position: absolute;
+    top: 0;
+    width: 98vw;
+}
+.main-card
+{
+    height: 70vh;
+    width: 95vw; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px ;
+    padding: 1rem;
+    background-color: white;
+
+}
+.card-1{
+    width: 70vw;
+    justify-content: center;
+    background-color:white;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    box-shadow: 10px 10px 10px 10px #333;
+    border: 1px solid #333; 
+    margin-left: 10vh;
+    margin-right: 10vh;
+
+ }
+.card-1 img
+{
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+}
+.card-1 ul{
+    list-style: disc;
+    display: block;
+}
+.card-1 button
+{
+    height: 3rem;
+    width: 15.9rem;
+    border-radius: 1rem;
+    text-align: center;
+    margin-left: 20px;
+    margin-right: 20px;
+
+} 
+.card-1 button:hover{
+    background-color: black;
+    color: white;
+}
+ .contents{
+    margin-top: 3rem;
+    text-align: center;
+    width: 15rem;
+    color:white;
+    font-size: 3.5rem;
+    padding: 2rem;
+}
+.contents p
+{
+    font-size: large;
+    color: whitesmoke;
+}
+.contents h1{
+    font-size: 3rem;
+    margin-bottom: 1rem;
+} 
+.vehical
+{
+    height: 50vh;
+    width: 95.4vw;
+    display: flex;
+    gap: 1rem;
+    padding: 2vh;
+    margin-top: 10vh;
+    background-color: #333;
+
+}
+ .vehicals{
+    width: 100vh;
+    justify-content: center;
+    background-color : #333;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    box-shadow: 1vh;
+    color: whitesmoke;
+    text-align: center;
+
+}
+.vehicals li
+{
+    color: whitesmoke;
+    list-style: disc;
+    display: block;
+}
+.vehicals ul
+{
+    color: whitesmoke;
+    list-style: disc;
+    display: block;
+}
+.footer p{
+    font-size: large;
+}
+/* Mobile View */
+@media (max-width: 768px) {
+.navbar {
+    flex-direction: column;
+    gap: 2rem;
+    height: 100%;
+    margin-left: 250px ;
+}
+ul{
+    flex-direction: column;
+    gap: 2rem;
+}
+.btn{
+    width: 100px;
+    margin-left: 30px;
+}
+.main-card{
+    flex-direction: column;
+    margin-top: 110vw ;
+    background-color: white;
+    width: 90vw;
+}
+.vehical{
+    margin-top: 600px;
+    flex-direction: column;
+    height: 800px;
+    width: 99vw;
+}
+.card-1 img{
+    width: 70vw ;
+}
+.card-1{
+    margin-left: 20vw;
+}
+.card-1 button{
+    width: 70vw;
+}
+}
+</style>
+<body>
+      <header>
+        <nav class="navbar">
+            <div class="logo">Drive<span>Smart</span></div>
+            <ul>
+                 <li><a href="./index.html">home</a></li>
+                <li><a href="./about.html">about</a></li>
+                <li><a href="./contact2.html">contact us</a></li>
+                <li><a href="./vehical.html">vehical</a></li>
+            </ul>
+            <button class="btn">Contact Sales</button>
+        </nav>
+    </header>
+    <section class="hero-2">
+        <div class="contents">
+            <h1>SUV Collection</h1>
+            <p>
+              Explore our range of spacies, versatile SUVS perfect for families and advanture
+            </p>
+        </div>
+    </section>
+    
+    <div class="main-card">
+    <div class="card-1">
+        <img src="./image/car4.jpg" alt="">
+        <h1>Mercides-benz gle</h1>
+        <ul>
+            <li class="check">Leather Seats</li>
+            <li class="check">Navigation System</li>
+            <li class="check">Panaromic Roof</li>
+        </ul>
+        <button class="veh-btn">View Details</button>
+    </div>
+     <div class="card-1">
+        <img src="./image/car 9.jpg" alt="">
+        <h1>Audi Q7</h1>
+        <ul>
+            <li class="check">Virtual Cockpit</li>
+            <li class="check">Bang & Olufsen Sound</li>
+            <li class="check">Air Suspention</li>
+        </ul>
+        <button class="veh-btn">View Details</button>
+    </div>
+     <div class="card-1">
+        <img src="./image/carss.jpg" alt="">
+        <h1>Luxes</h1>
+        <ul>
+            <li class="check">Perimium navigation</li>
+            <li class="check">Leathers seats</li>
+            <li class="check">Panorative Roof</li>
+        </ul>
+        <button class="veh-btn">View Details</button>
+    </div>
+</div>
+
+ <div class="vehical">
+    <!-- cardss -->
+     <div class="vehicals">
+        <h1>Drive<span>Smart</span></h1>
+        <p>
+            your premium destination for quality vehicales. we offer a wide selection of cars, SUV and truck to meet you driving needs.
+        </p>
+     </div>
+     <div class="vehicals">
+        <h1>Quick link</h1>
+       <ul>
+          <li>home</li>
+          <li>vehicle</li>
+          <li>about us</li>
+          <li>contact</li>
+          <li>FAQ</li>
+       </ul>
+     </div>
+       <div class="vehicals">
+        <h1>Vehicales categories</h1>
+       <ul>
+          <li>SUV</li>
+          <li>Sadans</li>
+          <li>Sports Car</li>
+            
+       </ul>
+     </div>
+       <div class="vehicals">
+        <h1>Contact us</h1>
+       <ul>
+          <li>123 auto Drive</li>
+          <li>Los Angeles, CA 90001</li>
+          <li>Phone:(555) 123-4567</li>
+          <li>Email: info@DriveSmart.com</li>
+       </ul>
+     </div>
+</body>
+</html>

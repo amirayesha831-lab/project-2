@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./image/pexels-nxbid0-18234151.jpg" type="image/x-icon">
+</head>
+<style>
+    body{
+    margin: 1%;
+    padding: 0%;
+    background-color: white;
+}
+.navbar{
+    display: flex;
+    background-color: white;
+    height: 50PX;
+    width: 195vh;
+    padding: 1rem;
+    justify-content: space-between;
+    font-size: large;
+    overflow: hidden;
+}
+ .logo{
+    color: black;
+    font-size: 1.9rem;
+    justify-content: center;
+
+}
+span{
+    color: red;
+
+}
+ul
+{
+    list-style: none;
+    display: flex;
+    gap: 4VW;
+}
+
+li 
+{
+    color: black;
+}
+
+li a{
+    text-decoration: none;
+    color: black;
+    margin: 1vh;
+
+}
+.btn{
+    height: 9vh;
+    width: 10vw;
+    background-color: black;
+    color: white;
+    border-radius: 1vh;
+    text-align: center;
+} 
+ .btn:hover{
+    background-color: white;
+    color: black;
+ }
+     .contact-section{
+        width: 100%;
+        height: 50vh;
+        background-color: gray;
+        text-align: center;
+        margin-top: 0;
+        padding-top: 50px;
+        position: relative;
+    }
+    .contact-section h1 {
+        color: white;
+        font-size: 5vh;
+    }
+     .contact-section p{
+            color: white;
+    }
+
+    /* get in touch section */
+
+     .form-info{
+    background-color: white ;
+    width: 95vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    padding: 10px;
+    margin-bottom: 1rem;
+} 
+  .touch{
+      height: 10vh;
+      width: 50%;
+  }
+  .touch h1{
+    font-size: 2rem;
+  } 
+ .information{
+    display: flex;
+    width: 45vw;
+    margin-left: 0;
+    justify-content: flex-end;
+    align-items: center;
+    float: left;
+    gap: 20px;
+} 
+ .left-callus{
+    width: 50%;
+    height: 40%;
+    background-color: whitesmoke;
+    text-align: left;
+    padding: 1rem;
+}
+.right-mail{
+
+    width: 50%;
+    height: 40%;
+    background-color:whitesmoke;
+    padding: 1rem;
+
+} 
+ .info-box{
+    background-color: whitesmoke;
+     color: black;
+    float: left;  
+    width: 90%;
+    align-items: center;
+    float: left;
+    margin-top: 1rem;
+    padding: 1rem;
+}
+.info-box h2{
+    color: black;
+    font-size: large;
+}
+.info-box textarea{
+    border: 1px solid black;
+    display: flex;
+    padding-left: 40vh;
+} 
+  .form{
+    width: 100%;
+    height: 90vh;
+    background-color: whitesmoke;
+    color: black;
+    padding: 3vh;
+    font-size: large;
+    float: right;
+    margin-top: 2vw;
+    float: left;
+}
+.form h2{
+      font-size: 2.5rem;
+      color: black;
+      margin-top: 5%;
+}
+.form input{
+    color: black;
+    font-size: large;
+     display: flex;
+     padding-left: 45vh;
+     font-size: large;
+
+
+} 
+ .form textarea{
+    border: 1px solid black;
+    padding: 1vh;
+    margin-bottom: 1rem;
+    display: flex;
+    padding-left: 35vh;
+    font-size: large;
+
+}
+.form button{
+    width: 93%;
+    height: 3rem;
+    background-color: black;
+    color: white;
+    padding: 1rem;
+    border: none;
+    border-radius: 1vh;
+}
+.form button:hover{
+    background-color: white;
+    color: black;
+}
+ .vehical{
+    margin-top: 18rem;
+}  
+.vehical
+{
+    height: 50vh;
+    width: 95.4vw;
+    display: flex;
+    gap: 1rem;
+    padding: 2vh;
+    background-color: #333;
+
+}
+ .vehicals{
+    width: 100vh;
+    justify-content: center;
+    background-color : #333;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    box-shadow: 1vh;
+    color: whitesmoke;
+    text-align: center;
+
+}
+.vehicals li
+{
+    color: whitesmoke;
+    list-style: disc;
+    display: block;
+}
+.vehicals ul
+{
+    color: whitesmoke;
+    list-style: disc;
+    display: block;
+}
+.footer p{
+    font-size: large;
+}
+/* Mobile View */
+@media (max-width: 768px) {
+.navbar {
+    flex-direction: column;
+    gap: 2rem;
+    height: 100%;
+    margin-left: 250px ;
+}
+ul{
+    flex-direction: column;
+    gap: 2rem;
+}
+.btn{
+    width: 100px;
+    margin-left: 30px;
+}
+.vehical{
+    margin-top: 1000px;
+    flex-direction: column;
+    height: 800px;
+    width: 99vw;
+}
+.form{
+    margin-top: 900px;
+}
+.form-info{
+    flex-direction: column;
+ }
+.right-mail{
+    width: 25vw;
+}
+.info-box{
+    width: 80vw;
+}
+.information{
+    width: 50vw;
+}
+.left-callus{
+    height: 35vw ;
+}
+.left-callus p{
+    margin-top: 40px;
+}
+}
+</style>
+<body>
+        <header>
+        <nav class="navbar">
+            <div class="logo">Drive<span>Smart</span></div>
+            <ul>
+                 <li><a href="./index.html">home</a></li>
+                <li><a href="./about.html">about</a></li>
+                <li><a href="./contact2.html">contact us</a></li>
+                <li><a href="./vehical.html">vehical</a></li>
+            </ul>
+            <button class="btn">Contact Sales</button>
+        </nav>
+    </header>
+    <section class="contact-section">
+        <h1>Contact Us</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, voluptate?</p>
+    </section>
+    <section class="form-info">
+    <div class="touch">
+        <h1>Get In Touch</h1>
+        <p> whether you  have questions about specific vehicles, need assistance with financing option, or want to schedule a drive , our team is here to help.fill out the form and wer's get back to you as soon as possible.</p>
+    <div class="information">
+        <div class="left-callus">
+            <h2>Call Us</h2>
+            <h4>Sales Department</h4>
+            <h4>(123) 456-789</h4>
+            <h4>Service Department</h4>
+            <p>(123) 456-789</p>
+        </div>
+        <div class="right-mail">
+        <h2>Email Us</h2>
+        <p>sales inquiries </p>
+        <h4>Sales@DriveSmart.Com</h4>
+        <h4>Customer Support</h4>
+        <p>Support@DriveSmart.Com</p>  
+      </div>
+    </div>
+        <div class="info-box">
+        <h2>visit our dearship</h2>
+        <p>123 Auto Drive  <br> Los angeles. CA  90001</p>
+         <h2>business hours</h2>
+         <p><strong><br>Monday- Friday: 9:00 AM- 8:00 PM <br> sATURDAY : 9:00 AM - 7: 00PM <br> sunday: 11:00 AM - 5:00 PM</p> 
+        <textarea name="meesage" id="message" placeholder="" cols="30" rows="10"></textarea>
+        </textarea>
+         </div>
+    </div>
+     <!-- contact form -->
+      <div class="form">
+        <form action="">
+            <h2>Contact Form</h2>
+            <label for="full name">Full Name</label>
+            <input type="text" placeholder="">
+            <label for="Email">Email Address</label>
+            <input type="email" placeholder="">
+            <label for="Phone number">Phone Number</label>
+            <input type="tel">
+            <label for="Message">Message</label>
+            <textarea name="meesage" id="message" placeholder="" cols="30" rows="10"></textarea>
+        </textarea>
+            <button type="submit">send message</button>
+        </form>
+      </div>
+    </section>
+    <div class="vehical">
+    <!-- cardss -->
+     <div class="vehicals">
+        <h1>Drive<span>Smart</span></h1>
+        <p>
+            your premium destination for quality vehicales. we offer a wide selection of cars, SUV and truck to meet you driving needs.
+        </p>
+     </div>
+     <div class="vehicals">
+        <h1>Quick link</h1>
+       <ul>
+          <li>home</li>
+          <li>vehicle</li>
+          <li>about us</li>
+          <li>contact</li>
+          <li>FAQ</li>
+       </ul>
+     </div>
+       <div class="vehicals">
+        <h1>Vehicales categories</h1>
+       <ul>
+          <li>SUV</li>
+          <li>Sadans</li>
+          <li>Sports Car</li>
+            
+       </ul>
+     </div>
+       <div class="vehicals">
+        <h1>Contact us</h1>
+       <ul>
+          <li>123 auto Drive</li>
+          <li>Los Angeles, CA 90001</li>
+          <li>Phone:(555) 123-4567</li>
+          <li>Email: info@DriveSmart.com</li>
+       </ul>
+     </div>
+</body>
+</html>

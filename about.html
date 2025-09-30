@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>about page</title>
+    \<link rel="shortcut icon" href="./image/pexels-nxbid0-18234151.jpg" type="image/x-icon">
+</head>
+<style>
+    body{
+    margin: 1%;
+    padding: 0%;
+    background-color: white;
+}
+.navbar{
+    display: flex;
+    background-color: white;
+    height: 50PX;
+    width: 195vh;
+    padding: 1rem;
+    justify-content: space-between;
+    font-size: large;
+    overflow: hidden;
+}
+ .logo{
+    color: black;
+    font-size: 1.9rem;
+    justify-content: center;
+
+}
+span{
+    color: red;
+
+}
+ul
+{
+    list-style: none;
+    display: flex;
+    gap: 4VW;
+}
+
+li 
+{
+    color: black;
+}
+
+li a{
+    text-decoration: none;
+    color: black;
+    margin: 1vh;
+
+}
+.btn{
+    height: 9vh;
+    width: 10vw;
+    background-color: black;
+    color: white;
+    border-radius: 1vh;
+    text-align: center;
+} 
+ .btn:hover{
+    background-color: white;
+    color: black;
+ }
+    .hero-1{
+    height: 70vh;
+    background-image: url(./image/car6.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+.content{
+    margin-top: 1rem;
+    text-align: center;
+    width: 100VH;
+    color:white;
+    font-size: 3VH;
+    padding: 20px;
+} 
+ .content p
+{
+    font-size: 1rem;
+    color: white;
+}
+.content h1{
+    font-size: 50px;
+    margin-bottom: 1rem;
+    display: block;
+}
+/* lines */
+ .hero-1::before{
+    content: '';
+    background-color: rgb(43, 131, 226);
+    height: 2px;
+    width: 0%;
+    position: absolute;
+    text-align: center;
+}
+.hero-1 h1:hover::before{
+    content: '';
+    background-color: rgb(226, 226, 43);
+    height: 2px;
+    text-align: center;
+    width: 36%;
+    position: absolute;
+    bottom: 0;
+    transition: all .2s ease-out;
+    margin-bottom: 48vh;
+}
+.TEAM
+{
+    text-align: center;
+}
+.TEAM p{
+    color: gray; 
+ } 
+ .main{
+    height: 70vh;
+    width: 94.9vw;  
+    display: flex;
+    gap: 1rem; 
+    padding: 1rem;
+    background-color: whitesmoke;
+    justify-content: center;
+
+}
+.card-2{
+    width: 250px;
+    justify-content: center;
+    background-color:white;
+    border-radius: 1rem;
+    margin-top: 0.3rem;
+    box-shadow: 10px 10px 10px 10px #333;
+    border: 1px solid #333;
+
+} 
+.card-2 img
+{
+    width: 250px;
+    height: 30vh;
+    border-radius: 1rem;
+}
+.card-2 h4
+{
+    color: blue;
+}  
+ .perfect{
+    background-color: #333;
+    padding: 1rem;
+    text-align: center;
+    width: 94.8vw;
+    margin-top: 10vh;
+}
+.perfect h2{
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+.perfect p{
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+.perfect button{
+     color: dimgray ;
+    border: none;
+    padding: 1rem 1rem;
+    margin-right: 1vh;
+    font-size: 3vh;
+    border-radius: 1rem;
+}
+button:hover{
+    background-color: black;
+    color: white;
+} 
+
+.vehical
+{
+    height: 50vh;
+    width: 95.4vw;
+    display: flex;
+    gap: 1rem;
+    padding: 2vh;
+    background-color: #333;
+
+}
+ .vehicals{
+    width: 100vh;
+    justify-content: center;
+    background-color : #333;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    box-shadow: 1vh;
+    color: whitesmoke;
+    text-align: center;
+
+}
+.vehicals li
+{
+    color: whitesmoke;
+    list-style: disc;
+    display: block;
+
+
+}
+.vehicals ul
+{
+    color: whitesmoke;
+    list-style: disc;
+    display: block;
+}
+.footer p{
+    font-size: large;
+}
+/* Mobile View */
+@media (max-width: 768px) {
+.navbar {
+    flex-direction: column;
+    gap: 2rem;
+    height: 100%;
+    margin-left: 250px ;
+}
+ul{
+    flex-direction: column;
+    gap: 2rem;
+}
+.btn{
+    width: 100px;
+    margin-left: 30px;
+}
+.main{
+    flex-direction: column;
+    margin-top: 110vw ;
+    background-color: white;
+}
+.perfect{
+    margin-top: 800px;
+     width: 98vw;
+}
+.card-2 img{
+    width: 60vw ;
+}
+.vehical{
+    flex-direction: column;
+    height: 800px;
+    width: 99vw;
+}
+.card-2{
+   margin-left: 20vw;
+   width: 60vw;
+}
+}
+</style>
+<body>
+      <header>
+        <nav class="navbar">
+            <div class="logo">Drive<span>Smart</span></div>
+            <ul>
+                <li><a href="./index.html">home</a></li>
+                <li><a href="./about.html">about</a></li>
+                <li><a href="./contact2.html">contact us</a></li>
+                <li><a href="./vehical.html">vehical</a></li>
+            </ul>
+            <button class="btn">Contact Sales</button>
+        </nav>
+    </header>
+    <section class="hero-1">
+        <div class="content">
+            <h1>About DriveSmart</h1>
+            <p>
+                your trusted partner in finding the perfect vehical of your life style
+            </p>
+        </div>
+    </section>
+      <div class="TEAM">
+    <h1>Our Team</h1>
+    <p>Meet the dedicated professionals who make DriveSmart the trusted choice for car buyers thoughtout the region.</p>
+    </div>
+    <div class="main">
+    <div class="card-2">
+        <img src="./image/car10.jpg" alt="" width="200PX">
+        <h1>Michael johnson</h1>
+        <h4>founder & CEO</h4>
+        <P>
+            When over 20 years in the automative industry, Michael founded Drivesmart with a vision to transform car buying. 
+        </P>
+    </div>
+
+        <div class="card-2">
+        <img src="./image/car7.jpg" alt="" width="200PX">
+        <h1>Sarah Williams</h1>
+        <h4>sales director</h4>
+        <p>
+            sarah lead our sales team with expertise in customer relations and automative market trends.
+        </p>
+    </div>
+
+        <div class="card-2">
+        <img src="./image/car 9.jpg" alt="" width="200PX">
+        <h1>David Chen</h1>
+        <h4>service manager</h4>
+        <p>
+            David ensures at vehicles meet our rigeous quality standard before joining car inventory
+        </p>
+    </div>
+
+
+        <div class="card-2">
+        <img src="./image/car13.jpg" alt="" width="200PX">
+        <h1>jennifer  lOPEZ</h1>
+        <h4>Financing manager</h4>
+        <P>
+           <small>JENNIFER WORKS WITH CUSTOMERS TO FIND BEST FINANCING solution tailored to their needs.</small>  
+        </P>
+    </div>
+</div>
+<section class="perfect">
+    <h2>Ready to find your Perfect vehicle</h2>
+    <p>
+        Discover our extensive inventory of premium vehicals, or get in touch with our friendly team to discuss your specific needs.
+    </p>
+    <button>Browse Inventory</button>
+    <button>contact us</button>
+</section>
+<!-- perfect vehical -->
+ <div class="vehical">
+    <!-- cardss -->
+     <div class="vehicals">
+        <h1>Drive<span>Smart</span></h1>
+        <p>
+            your premium destination for quality vehicales. we offer a wide selection of cars, SUV and truck to meet you driving needs.
+        </p>
+     </div>
+     <div class="vehicals">
+        <h1>Quick link</h1>
+       <ul>
+          <li>home</li>
+          <li>vehicle</li>
+          <li>about us</li>
+          <li>contact</li>
+          <li>FAQ</li>
+       </ul>
+     </div>
+       <div class="vehicals">
+        <h1>Vehicales categories</h1>
+       <ul>
+          <li>SUV</li>
+          <li>Sadans</li>
+          <li>Sports Car</li>
+            
+       </ul>
+     </div>
+       <div class="vehicals">
+        <h1>Contact us</h1>
+       <ul>
+          <li>123 auto Drive</li>
+          <li>Los Angeles, CA 90001</li>
+          <li>Phone:(555) 123-4567</li>
+          <li>Email: info@DriveSmart.com</li>
+       </ul>
+     </div>
+    </div>
+    
+</body>
+</html>
